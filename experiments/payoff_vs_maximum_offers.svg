@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#222">
+<text x="28" y="31" font-size="20" font-weight="bold">Mean agent payoff</text>
+<text x="28" y="51">Controlled logistic opponents · points per episode · 95% scenario intervals</text>
+<path d="M60 286.0 H724" stroke="#ddd"/>
+<text x="51" y="290.0" text-anchor="end">18</text>
+<path d="M60 231.5 H724" stroke="#ddd"/>
+<text x="51" y="235.5" text-anchor="end">19.75</text>
+<path d="M60 177.0 H724" stroke="#ddd"/>
+<text x="51" y="181.0" text-anchor="end">21.5</text>
+<path d="M60 122.5 H724" stroke="#ddd"/>
+<text x="51" y="126.5" text-anchor="end">23.25</text>
+<path d="M60 68.0 H724" stroke="#ddd"/>
+<text x="51" y="72.0" text-anchor="end">25</text>
+<text x="80.0" y="311" text-anchor="middle">1</text>
+<text x="390.0" y="311" text-anchor="middle">3</text>
+<text x="700.0" y="311" text-anchor="middle">5</text>
+<text x="390" y="336" text-anchor="middle">Maximum offers</text>
+<polyline points="68.0,216.48395238095236 378.0,143.18404761904762 688.0,124.32704761904762" fill="none" stroke="#1765a2" stroke-width="2"/>
+<path d="M68.0 230.4456845238096 V203.5477285714286 M65.0 230.4456845238096 h6 M65.0 203.5477285714286 h6" stroke="#1765a2"/>
+<circle cx="68.0" cy="216.48395238095236" r="4" fill="#1765a2"/>
+<path d="M378.0 154.4586702380951 V132.90119523809489 M375.0 154.4586702380951 h6 M375.0 132.90119523809489 h6" stroke="#1765a2"/>
+<circle cx="378.0" cy="143.18404761904762" r="4" fill="#1765a2"/>
+<path d="M688.0 134.36906190476194 V115.52075595238063 M685.0 134.36906190476194 h6 M685.0 115.52075595238063 h6" stroke="#1765a2"/>
+<circle cx="688.0" cy="124.32704761904762" r="4" fill="#1765a2"/>
+<circle cx="31" cy="372" r="4" fill="#1765a2"/>
+<text x="40" y="376">Population-fixed</text>
+<polyline points="76.0,216.48395238095236 386.0,154.29166666666674 696.0,152.81238095238083" fill="none" stroke="#087e6a" stroke-width="2"/>
+<path d="M76.0 230.4456845238096 V203.5477285714286 M73.0 230.4456845238096 h6 M73.0 203.5477285714286 h6" stroke="#087e6a"/>
+<circle cx="76.0" cy="216.48395238095236" r="4" fill="#087e6a"/>
+<path d="M386.0 164.1120476190473 V144.9979892857142 M383.0 164.1120476190473 h6 M383.0 144.9979892857142 h6" stroke="#087e6a"/>
+<circle cx="386.0" cy="154.29166666666674" r="4" fill="#087e6a"/>
+<path d="M696.0 162.54491309523797 V143.64677857142834 M693.0 162.54491309523797 h6 M693.0 143.64677857142834 h6" stroke="#087e6a"/>
+<circle cx="696.0" cy="152.81238095238083" r="4" fill="#087e6a"/>
+<circle cx="212" cy="372" r="4" fill="#087e6a"/>
+<text x="221" y="376">Population-adaptive</text>
+<polyline points="84.0,229.34595238095235 394.0,148.07088095238086 704.0,126.3383571428572" fill="none" stroke="#a34b14" stroke-width="2"/>
+<path d="M84.0 243.78186696428574 V215.83553214285703 M81.0 243.78186696428574 h6 M81.0 215.83553214285703 h6" stroke="#a34b14"/>
+<circle cx="84.0" cy="229.34595238095235" r="4" fill="#a34b14"/>
+<path d="M394.0 160.8485681547618 V135.49374077380938 M391.0 160.8485681547618 h6 M391.0 135.49374077380938 h6" stroke="#a34b14"/>
+<circle cx="394.0" cy="148.07088095238086" r="4" fill="#a34b14"/>
+<path d="M704.0 138.09929494047623 V115.64552202380952 M701.0 138.09929494047623 h6 M701.0 115.64552202380952 h6" stroke="#a34b14"/>
+<circle cx="704.0" cy="126.3383571428572" r="4" fill="#a34b14"/>
+<circle cx="393" cy="372" r="4" fill="#a34b14"/>
+<text x="402" y="376">Personalized-fixed</text>
+<polyline points="92.0,229.34595238095235 402.0,145.79355952380962 712.0,137.87289285714292" fill="none" stroke="#7c3aad" stroke-width="2"/>
+<path d="M92.0 243.78186696428574 V215.83553214285703 M89.0 243.78186696428574 h6 M89.0 215.83553214285703 h6" stroke="#7c3aad"/>
+<circle cx="92.0" cy="229.34595238095235" r="4" fill="#7c3aad"/>
+<path d="M402.0 157.56046636904753 V134.9466645833333 M399.0 157.56046636904753 h6 M399.0 134.9466645833333 h6" stroke="#7c3aad"/>
+<circle cx="402.0" cy="145.79355952380962" r="4" fill="#7c3aad"/>
+<path d="M712.0 149.11218779761944 V127.4805538690477 M709.0 149.11218779761944 h6 M709.0 127.4805538690477 h6" stroke="#7c3aad"/>
+<circle cx="712.0" cy="137.87289285714292" r="4" fill="#7c3aad"/>
+<circle cx="574" cy="372" r="4" fill="#7c3aad"/>
+<text x="583" y="376">Personalized-adaptive</text>
+</g></svg>

@@ -1,0 +1,524 @@
+{
+  "training_decisions": 593,
+  "validation_decisions": 83,
+  "validation_accepts": 73,
+  "validation_rejects": 10,
+  "validation_log_loss": {
+    "constant": 0.37114459801117927,
+    "value_only": 0.34707249275214763,
+    "pooled_contextual": 0.22258734870697333,
+    "hierarchical_personalized": 0.15778229999909918
+  },
+  "prior_trials": {
+    "value_only": [
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": null
+        },
+        "log_loss": 0.34815824627451886
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": null
+        },
+        "log_loss": 0.34724187595949724
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.34710381209761715
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.3470794447164085
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.3470740992819806
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.3470728115984122
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.34707249275214763
+      }
+    ],
+    "pooled_contextual": [
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": null
+        },
+        "log_loss": 0.22847132865954967
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": null
+        },
+        "log_loss": 0.22366737301519232
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.22280997625269736
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.22263884697404498
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.22259939037634824
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.22258974590157835
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": null
+        },
+        "log_loss": 0.22258734870697333
+      }
+    ],
+    "hierarchical_personalized": [
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.22670488056272753
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.22215905866738472
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.20769752238602418
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.18032532963259348
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.17254942659989259
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.19954645647716424
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.25,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.25155380400654453
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.2218264980441618
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21687670867310746
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.2010864548353311
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.17211909627689403
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.16141928933711638
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.18020990748540583
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 0.5,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.2183759709103834
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.22094711410699278
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21587889414951714
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.19963194472942375
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.16996177909791158
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.1586236502190807
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.17557823910658316
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 1.0,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.2090897436696118
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.22077057416635984
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21567238577234774
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.19930374690196512
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.16943339869173163
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.15798277313085682
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.17467747410248616
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 2.0,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.20706826456856614
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.22072977868254942
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21562411096208103
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.1992246903591874
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.1693027994697812
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.157829502557415
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.17448785611402662
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 4.0,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.20661917785857534
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.2207198005197526
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21561223718918113
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.19920503783272864
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.1692702044488626
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.15779169862304163
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.17444307852669305
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 8.0,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.20651196309030642
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 0.25
+        },
+        "log_loss": 0.22071731997055413
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 0.5
+        },
+        "log_loss": 0.21560929731565648
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 1.0
+        },
+        "log_loss": 0.19920019771713943
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 2.0
+        },
+        "log_loss": 0.16926205877345504
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 4.0
+        },
+        "log_loss": 0.15778229999909918
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 8.0
+        },
+        "log_loss": 0.17443228360173182
+      },
+      {
+        "priors": {
+          "intercept_sd": 5.0,
+          "shared_sd": 16.0,
+          "offset_sd": 16.0
+        },
+        "log_loss": 0.20648548969007802
+      }
+    ]
+  }
+}

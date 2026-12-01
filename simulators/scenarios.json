@@ -1,0 +1,971 @@
+{
+  "seed": 329,
+  "scenarios": [
+    {
+      "agent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8299381023331648,
+        0.30881496154924926,
+        0.3356598110642953,
+        0.39091619308571035
+      ],
+      "scenario_id": "human_model_0",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_1"
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8299381023331648,
+        0.30881496154924926,
+        0.3356598110642953,
+        0.39091619308571035
+      ],
+      "scenario_id": "synthetic_logistic_0_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": -2
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_0",
+      "reference_offset": -1,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8299381023331648,
+        0.30881496154924926,
+        0.3356598110642953,
+        0.39091619308571035
+      ],
+      "scenario_id": "synthetic_logistic_0_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": -1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_0",
+      "reference_offset": -1,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8299381023331648,
+        0.30881496154924926,
+        0.3356598110642953,
+        0.39091619308571035
+      ],
+      "scenario_id": "synthetic_logistic_0_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_0",
+      "reference_offset": -1,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8299381023331648,
+        0.30881496154924926,
+        0.3356598110642953,
+        0.39091619308571035
+      ],
+      "scenario_id": "synthetic_threshold_0",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.3333333333333333,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_0"
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.35339467304322614,
+        0.13204574100210487,
+        0.46110709881305434,
+        0.5360954766197085
+      ],
+      "scenario_id": "human_model_1",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_10"
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.35339467304322614,
+        0.13204574100210487,
+        0.46110709881305434,
+        0.5360954766197085
+      ],
+      "scenario_id": "synthetic_logistic_1_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": -1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_1",
+      "reference_offset": 0,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.35339467304322614,
+        0.13204574100210487,
+        0.46110709881305434,
+        0.5360954766197085
+      ],
+      "scenario_id": "synthetic_logistic_1_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_1",
+      "reference_offset": 0,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.35339467304322614,
+        0.13204574100210487,
+        0.46110709881305434,
+        0.5360954766197085
+      ],
+      "scenario_id": "synthetic_logistic_1_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_1",
+      "reference_offset": 0,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Food",
+        "Firewood",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.35339467304322614,
+        0.13204574100210487,
+        0.46110709881305434,
+        0.5360954766197085
+      ],
+      "scenario_id": "synthetic_threshold_1",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.4444444444444444,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_1"
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.9444650888242134,
+        0.5779094982410418,
+        0.39528582606880225,
+        0.25320327194642145
+      ],
+      "scenario_id": "human_model_2",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_101"
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.9444650888242134,
+        0.5779094982410418,
+        0.39528582606880225,
+        0.25320327194642145
+      ],
+      "scenario_id": "synthetic_logistic_2_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_2",
+      "reference_offset": 1,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.9444650888242134,
+        0.5779094982410418,
+        0.39528582606880225,
+        0.25320327194642145
+      ],
+      "scenario_id": "synthetic_logistic_2_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": 1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_2",
+      "reference_offset": 1,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.9444650888242134,
+        0.5779094982410418,
+        0.39528582606880225,
+        0.25320327194642145
+      ],
+      "scenario_id": "synthetic_logistic_2_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 2
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_2",
+      "reference_offset": 1,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Food",
+        "Firewood"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.9444650888242134,
+        0.5779094982410418,
+        0.39528582606880225,
+        0.25320327194642145
+      ],
+      "scenario_id": "synthetic_threshold_2",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.5555555555555556,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_2"
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8946432625316336,
+        0.8014943888445674,
+        0.7807228730428312,
+        0.870143213298992
+      ],
+      "scenario_id": "human_model_3",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_103"
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8946432625316336,
+        0.8014943888445674,
+        0.7807228730428312,
+        0.870143213298992
+      ],
+      "scenario_id": "synthetic_logistic_3_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": -2
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_3",
+      "reference_offset": -1,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8946432625316336,
+        0.8014943888445674,
+        0.7807228730428312,
+        0.870143213298992
+      ],
+      "scenario_id": "synthetic_logistic_3_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": -1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_3",
+      "reference_offset": -1,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8946432625316336,
+        0.8014943888445674,
+        0.7807228730428312,
+        0.870143213298992
+      ],
+      "scenario_id": "synthetic_logistic_3_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_3",
+      "reference_offset": -1,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "opponent_priorities": [
+        "Water",
+        "Firewood",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.8946432625316336,
+        0.8014943888445674,
+        0.7807228730428312,
+        0.870143213298992
+      ],
+      "scenario_id": "synthetic_threshold_3",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.3333333333333333,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_3"
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.49054339284786563,
+        0.41477799784939895,
+        0.628477602995131,
+        0.3889696059511262
+      ],
+      "scenario_id": "human_model_4",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_104"
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.49054339284786563,
+        0.41477799784939895,
+        0.628477602995131,
+        0.3889696059511262
+      ],
+      "scenario_id": "synthetic_logistic_4_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": -1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_4",
+      "reference_offset": 0,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.49054339284786563,
+        0.41477799784939895,
+        0.628477602995131,
+        0.3889696059511262
+      ],
+      "scenario_id": "synthetic_logistic_4_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_4",
+      "reference_offset": 0,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.49054339284786563,
+        0.41477799784939895,
+        0.628477602995131,
+        0.3889696059511262
+      ],
+      "scenario_id": "synthetic_logistic_4_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_4",
+      "reference_offset": 0,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Food",
+        "Water"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.49054339284786563,
+        0.41477799784939895,
+        0.628477602995131,
+        0.3889696059511262
+      ],
+      "scenario_id": "synthetic_threshold_4",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.4444444444444444,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_4"
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.4433379484820158,
+        0.3678772973447839,
+        0.18958004796257466,
+        0.00434282838554001
+      ],
+      "scenario_id": "human_model_5",
+      "rule": {
+        "kind": "logistic"
+      },
+      "reference_source": "human",
+      "history_id": "speaker_105"
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.4433379484820158,
+        0.3678772973447839,
+        0.18958004796257466,
+        0.00434282838554001
+      ],
+      "scenario_id": "synthetic_logistic_5_delta_-1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 0
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_5",
+      "reference_offset": 1,
+      "delta": -1
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.4433379484820158,
+        0.3678772973447839,
+        0.18958004796257466,
+        0.00434282838554001
+      ],
+      "scenario_id": "synthetic_logistic_5_delta_+0",
+      "rule": {
+        "kind": "logistic",
+        "offset": 1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_5",
+      "reference_offset": 1,
+      "delta": 0
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.4433379484820158,
+        0.3678772973447839,
+        0.18958004796257466,
+        0.00434282838554001
+      ],
+      "scenario_id": "synthetic_logistic_5_delta_+1",
+      "rule": {
+        "kind": "logistic",
+        "offset": 2
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_logistic_5",
+      "reference_offset": 1,
+      "delta": 1
+    },
+    {
+      "agent_priorities": [
+        "Food",
+        "Water",
+        "Firewood"
+      ],
+      "opponent_priorities": [
+        "Firewood",
+        "Water",
+        "Food"
+      ],
+      "chat_counts": [
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "uniforms": [
+        0.4433379484820158,
+        0.3678772973447839,
+        0.18958004796257466,
+        0.00434282838554001
+      ],
+      "scenario_id": "synthetic_threshold_5",
+      "rule": {
+        "kind": "threshold",
+        "cutoff": 0.5555555555555556,
+        "noise": 0.1
+      },
+      "reference_source": "synthetic",
+      "history_id": "synthetic_threshold_5"
+    }
+  ]
+}

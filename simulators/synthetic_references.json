@@ -1,0 +1,746 @@
+{
+  "synthetic_logistic_0": [
+    {
+      "response_id": "synthetic_logistic_0:0",
+      "features": {
+        "normalized_payoff": 0.5277777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_0:1",
+      "features": {
+        "normalized_payoff": 0.7222222222222222,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_0:2",
+      "features": {
+        "normalized_payoff": 0.5833333333333334,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_0:3",
+      "features": {
+        "normalized_payoff": 0.1111111111111111,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_0:4",
+      "features": {
+        "normalized_payoff": 0.6388888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_0:5",
+      "features": {
+        "normalized_payoff": 0.08333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    }
+  ],
+  "synthetic_threshold_0": [
+    {
+      "response_id": "synthetic_threshold_0:0",
+      "features": {
+        "normalized_payoff": 0.7222222222222222,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_0:1",
+      "features": {
+        "normalized_payoff": 0.3333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_0:2",
+      "features": {
+        "normalized_payoff": 0.1388888888888889,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_0:3",
+      "features": {
+        "normalized_payoff": 0.5833333333333334,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_0:4",
+      "features": {
+        "normalized_payoff": 0.8888888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_0:5",
+      "features": {
+        "normalized_payoff": 0.2777777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    }
+  ],
+  "synthetic_logistic_1": [
+    {
+      "response_id": "synthetic_logistic_1:0",
+      "features": {
+        "normalized_payoff": 0.8888888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_1:1",
+      "features": {
+        "normalized_payoff": 0.4166666666666667,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_1:2",
+      "features": {
+        "normalized_payoff": 0.8333333333333334,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_1:3",
+      "features": {
+        "normalized_payoff": 0.3888888888888889,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_1:4",
+      "features": {
+        "normalized_payoff": 0.25,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_logistic_1:5",
+      "features": {
+        "normalized_payoff": 0.3611111111111111,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_threshold_1": [
+    {
+      "response_id": "synthetic_threshold_1:0",
+      "features": {
+        "normalized_payoff": 0.8888888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_1:1",
+      "features": {
+        "normalized_payoff": 0.5555555555555556,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_1:2",
+      "features": {
+        "normalized_payoff": 0.6666666666666666,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_1:3",
+      "features": {
+        "normalized_payoff": 1.0,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_1:4",
+      "features": {
+        "normalized_payoff": 0.75,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_1:5",
+      "features": {
+        "normalized_payoff": 0.6944444444444444,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_logistic_2": [
+    {
+      "response_id": "synthetic_logistic_2:0",
+      "features": {
+        "normalized_payoff": 0.5,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_2:1",
+      "features": {
+        "normalized_payoff": 0.6388888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_2:2",
+      "features": {
+        "normalized_payoff": 0.7777777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_2:3",
+      "features": {
+        "normalized_payoff": 0.0,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_2:4",
+      "features": {
+        "normalized_payoff": 0.7777777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_2:5",
+      "features": {
+        "normalized_payoff": 0.1111111111111111,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_threshold_2": [
+    {
+      "response_id": "synthetic_threshold_2:0",
+      "features": {
+        "normalized_payoff": 0.6666666666666666,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_2:1",
+      "features": {
+        "normalized_payoff": 0.7222222222222222,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_2:2",
+      "features": {
+        "normalized_payoff": 0.3333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_2:3",
+      "features": {
+        "normalized_payoff": 0.6944444444444444,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_2:4",
+      "features": {
+        "normalized_payoff": 0.6111111111111112,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_2:5",
+      "features": {
+        "normalized_payoff": 0.75,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_logistic_3": [
+    {
+      "response_id": "synthetic_logistic_3:0",
+      "features": {
+        "normalized_payoff": 0.6944444444444444,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_3:1",
+      "features": {
+        "normalized_payoff": 0.5555555555555556,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_3:2",
+      "features": {
+        "normalized_payoff": 0.4444444444444444,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_3:3",
+      "features": {
+        "normalized_payoff": 0.6666666666666666,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_3:4",
+      "features": {
+        "normalized_payoff": 0.3888888888888889,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_3:5",
+      "features": {
+        "normalized_payoff": 0.5277777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_threshold_3": [
+    {
+      "response_id": "synthetic_threshold_3:0",
+      "features": {
+        "normalized_payoff": 0.08333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_3:1",
+      "features": {
+        "normalized_payoff": 0.1111111111111111,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_3:2",
+      "features": {
+        "normalized_payoff": 0.8611111111111112,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_3:3",
+      "features": {
+        "normalized_payoff": 0.5,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_3:4",
+      "features": {
+        "normalized_payoff": 0.75,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_3:5",
+      "features": {
+        "normalized_payoff": 0.5277777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    }
+  ],
+  "synthetic_logistic_4": [
+    {
+      "response_id": "synthetic_logistic_4:0",
+      "features": {
+        "normalized_payoff": 0.5,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_4:1",
+      "features": {
+        "normalized_payoff": 0.3888888888888889,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_4:2",
+      "features": {
+        "normalized_payoff": 0.8888888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_4:3",
+      "features": {
+        "normalized_payoff": 0.7777777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_4:4",
+      "features": {
+        "normalized_payoff": 0.75,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_4:5",
+      "features": {
+        "normalized_payoff": 0.0,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    }
+  ],
+  "synthetic_threshold_4": [
+    {
+      "response_id": "synthetic_threshold_4:0",
+      "features": {
+        "normalized_payoff": 0.08333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_4:1",
+      "features": {
+        "normalized_payoff": 0.7222222222222222,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_4:2",
+      "features": {
+        "normalized_payoff": 0.3888888888888889,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_4:3",
+      "features": {
+        "normalized_payoff": 0.4722222222222222,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_4:4",
+      "features": {
+        "normalized_payoff": 1.0,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_4:5",
+      "features": {
+        "normalized_payoff": 0.6666666666666666,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_logistic_5": [
+    {
+      "response_id": "synthetic_logistic_5:0",
+      "features": {
+        "normalized_payoff": 0.8333333333333334,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_5:1",
+      "features": {
+        "normalized_payoff": 0.6388888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_5:2",
+      "features": {
+        "normalized_payoff": 0.5,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_5:3",
+      "features": {
+        "normalized_payoff": 0.6111111111111112,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_5:4",
+      "features": {
+        "normalized_payoff": 0.6111111111111112,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_logistic_5:5",
+      "features": {
+        "normalized_payoff": 0.08333333333333333,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ],
+  "synthetic_threshold_5": [
+    {
+      "response_id": "synthetic_threshold_5:0",
+      "features": {
+        "normalized_payoff": 0.6388888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_5:1",
+      "features": {
+        "normalized_payoff": 0.6944444444444444,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_5:2",
+      "features": {
+        "normalized_payoff": 0.8888888888888888,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    },
+    {
+      "response_id": "synthetic_threshold_5:3",
+      "features": {
+        "normalized_payoff": 0.2777777777777778,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_5:4",
+      "features": {
+        "normalized_payoff": 0.5,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 0
+    },
+    {
+      "response_id": "synthetic_threshold_5:5",
+      "features": {
+        "normalized_payoff": 1.0,
+        "dialogue_turn_count": 11.0,
+        "normalized_payoff_change": null,
+        "has_previous_offer": 0
+      },
+      "accepted": 1
+    }
+  ]
+}

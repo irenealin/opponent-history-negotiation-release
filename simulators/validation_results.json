@@ -1,0 +1,17 @@
+{
+  "training_decisions": 227,
+  "training_rate": 0.8898678414096917,
+  "validation": {
+    "decisions": 167,
+    "accepts": 148,
+    "rejects": 19,
+    "simulator": {
+      "log_loss": 0.2621640111853095,
+      "brier": 0.07760272951849585
+    },
+    "constant": {
+      "log_loss": 0.3543975630629947,
+      "brier": 0.10084153531125953
+    }
+  }
+}

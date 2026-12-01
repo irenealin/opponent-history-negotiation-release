@@ -1,0 +1,9 @@
+partition,scope,assigned_games,games_with_responses,responders,accepts,rejects,decisions
+predictor_train,all,515,509,367,505,88,593
+predictor_train,has_predictor_history,515,509,367,505,88,593
+validation,all,155,150,137,148,19,167
+validation,has_predictor_history,155,77,61,73,10,83
+simulator_train,all,206,202,183,202,25,227
+simulator_train,has_predictor_history,206,100,80,97,13,110
+final_test,all,154,151,143,150,35,185
+final_test,has_predictor_history,154,78,66,75,24,99
